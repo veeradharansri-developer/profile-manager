@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Manager</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-indigo-500 via-purple-500 to-blue-500">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md p-6 text-center">
+    <h1 class="text-3xl font-bold">🌈 Profile Manager</h1>
+    <a href="profiles.html"
+       class="inline-block mt-4 px-6 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">
+      📂 View Saved Profiles
+    </a>
+  </header>
+
+  <!-- Form Section -->
+  <section class="max-w-2xl mx-auto mt-8 bg-white rounded-2xl shadow-lg p-6">
+    <h2 class="text-xl font-semibold mb-4">➕ Add Profile</h2>
+
+    <form id="profileForm" class="space-y-4">
+      <input id="name" type="text" required
+        placeholder="Full Name"
+        class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400">
+
+      <input id="phone" type="text" required
+        placeholder="Phone Number"
+        class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400">
+
+      <input id="email" type="email" required
+        placeholder="Email"
+        class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400">
+         <input
+  id="dob"
+  type="date"
+  required
+  class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400"
+/>
+ <div class="mb-1">
+          <p class="text-gray-900 text-lg mb-2">Gender</p>
+          <div class="flex items-center">
+            <input
+              type="radio"
+              name="gender"
+              id="genderMale"
+              value="Male"
+              checked
+            />
+            <label for="genderMale" class="ml-2 text-gray-700">Male</label>
+            <input
+              type="radio"
+              name="gender"
+              id="genderFemale"
+              value="Female"
+              class="ml-4"
+            />
+            <label for="genderFemale" class="ml-2 text-gray-700">Female</label>
+          </div>
+        </div>
+      <select id="group"
+        class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400">
+        <option>Family</option>
+        <option>Friends</option>
+        <option>Work</option>
+        <option>Others</option>
+      </select>
+
+      <button type="submit"
+        class="w-full py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-700">
+        Save Profile
+      </button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
